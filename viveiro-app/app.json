@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "viveiro-app",
+    "slug": "snack-af84c145-259e-4d7b-bd76-4c47557ebb11",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "description": "(projeto realizado para uma atividade escolar). O projeto trata-se de uma aplicação que registra os usuários para que possam fazer a pedida de mudas pelo sistema de doação de mudas da prefeitura."
+  }
+}
